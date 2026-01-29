@@ -1,0 +1,11 @@
+# Windows编译的可执行文件（C语言编译的.exe）
+*.exe
+# 临时文件/备份文件
+*.tmp
+*.bak
+*.o
+# VS Code编辑器的本地配置文件（不上传）
+.vscode/
+# 其他IDE配置文件（可选，防止后续加其他工具）
+.idea/
+*.sublime-project
